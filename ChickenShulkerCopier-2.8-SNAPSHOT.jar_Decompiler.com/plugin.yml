@@ -1,0 +1,21 @@
+name: ChickenShulkerCopier
+version: 2.8
+main: org.tnt.chickenShulkerCopier.ChickenShulkerCopier
+api-version: "1.21"
+description: 通过鸡复制潜影盒，支持多阶段速率、力竭死亡、自动命名和黑名单检测
+author: A2whatever33 - 2A2T.ORG
+
+commands:
+  csc:
+    description: 复制鸡插件主命令
+    usage: /csc <help|info|add|remove|list|reload>
+    permission: chickenshulker.admin
+    aliases: [chickenshulker]
+
+permissions:
+  chickenshulker.use:
+    description: 允许使用复制鸡功能
+    default: true
+  chickenshulker.admin:
+    description: 允许管理黑名单
+    default: op
